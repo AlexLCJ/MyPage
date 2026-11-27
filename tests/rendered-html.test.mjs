@@ -40,6 +40,16 @@ test("server-renders the finished portfolio", async () => {
     /aria-label="Hi, I(?:&#x27;|&apos;|')m Changjun Li"/i,
   );
   assert.match(html, /About Me/i);
+  assert.match(html, /Studying mathematics\. Building useful AI\./);
+  assert.match(
+    html,
+    /admitted to the MSc in Mathematics at The Chinese University of Hong Kong \(CUHK\), with studies planned for August 2027 – June 2028\./,
+  );
+  assert.match(
+    html,
+    /BEng in Intelligent Science and Technology and a BSc in Mathematics and Applied Mathematics at Chongqing University of Posts and Telecommunications \(September 2023 – June 2027\)/,
+  );
+  assert.match(html, /<li>Incoming CUHK MSc Student<\/li>/);
   assert.match(html, /aria-label="Selected work"/i);
   assert.match(html, />Work<\/h2>/i);
   assert.match(html, /aria-label="Music and piano"/i);
@@ -274,7 +284,7 @@ test("removes the disposable starter and keeps portfolio metadata", async () => 
   );
   assert.match(page, /src="\/assets\/changjun-li-profile\.jpg"/);
   assert.match(page, /title="ABOUT ME"/);
-  assert.match(page, /Studying intelligent systems\. Building useful AI\./);
+  assert.match(page, /Studying mathematics\. Building useful AI\./);
   assert.match(page, /Double-Degree Student/);
   assert.match(page, /AI Researcher/);
   assert.match(page, /AI Product Experience/);

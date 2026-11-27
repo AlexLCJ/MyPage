@@ -345,18 +345,22 @@ function AboutSection() {
       >
         <div className="about-scroll-expand__content">
           <p className="about-scroll-expand__eyebrow">
-            CQUPT · Double Degree · Class of 2027
+            CUHK · Incoming MSc
           </p>
           <h2 className="about-scroll-expand__heading">
-            Studying intelligent systems. Building useful AI.
+            Studying mathematics. Building useful AI.
           </h2>
           <div className="about-scroll-expand__copy">
             <p>
-              I&apos;m Changjun Li, a double-degree student at Chongqing
-              University of Posts and Telecommunications, studying Intelligent
-              Science and Technology alongside Mathematics and Applied
-              Mathematics. My path also includes applied AI research and
-              hands-on AI product work.
+              I&apos;ve been admitted to the MSc in Mathematics at The Chinese
+              University of Hong Kong (CUHK), with studies planned for
+              August 2027 – June 2028.
+            </p>
+            <p>
+              I&apos;m currently pursuing a BEng in Intelligent Science and
+              Technology and a BSc in Mathematics and Applied Mathematics at
+              Chongqing University of Posts and Telecommunications
+              (September 2023 – June 2027).
             </p>
             <p>
               I&apos;ve published research on financial time-series forecasting
@@ -365,7 +369,7 @@ function AboutSection() {
             </p>
           </div>
           <ul className="about-scroll-expand__roles" aria-label="Roles">
-            <li>Double-Degree Student</li>
+            <li>Incoming CUHK MSc Student</li>
             <li>AI Researcher</li>
             <li>AI Product Experience</li>
           </ul>
