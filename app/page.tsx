@@ -261,11 +261,11 @@ function HeroSection({
             pauseOnHover
             yoyo={false}
             showBorder={false}
-            ariaLabel="CQUPT Double-Degree Student, AI Researcher, AI Product Experience"
+            ariaLabel="Incoming CUHK MSc in Mathematics, AI Researcher, AI Product Experience"
           >
             <span className="hero-role-lines">
               <span className="hero-role-line">
-                CQUPT <strong>Double-Degree</strong> Student
+                Incoming CUHK <strong>MSc in Mathematics</strong>
               </span>
               <span className="hero-role-line">
                 <strong>AI Researcher</strong>

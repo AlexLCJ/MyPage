@@ -68,8 +68,9 @@ test("server-renders the finished portfolio", async () => {
   );
   assert.match(
     html,
-    /aria-label="CQUPT Double-Degree Student, AI Researcher, AI Product Experience"/i,
+    /aria-label="Incoming CUHK MSc in Mathematics, AI Researcher, AI Product Experience"/i,
   );
+  assert.match(html, /Incoming CUHK <strong>MSc in Mathematics<\/strong>/);
   assert.doesNotMatch(html, /Services/i);
   assert.doesNotMatch(html, /Nextlevel Studio/i);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/i);
@@ -285,7 +286,6 @@ test("removes the disposable starter and keeps portfolio metadata", async () => 
   assert.match(page, /src="\/assets\/changjun-li-profile\.jpg"/);
   assert.match(page, /title="ABOUT ME"/);
   assert.match(page, /Studying mathematics\. Building useful AI\./);
-  assert.match(page, /Double-Degree Student/);
   assert.match(page, /AI Researcher/);
   assert.match(page, /AI Product Experience/);
   assert.match(
